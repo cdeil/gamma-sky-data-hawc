@@ -1,0 +1,1688 @@
+{
+  "schema_version": 1,
+  "catalog": "3HWC",
+  "catalog_version": "3HWC",
+  "frame": "j2000",
+  "source_url": "https://data.hawc-observatory.org/datasets/3hwc-survey/3HWC.yaml",
+  "reference_url": "https://doi.org/10.3847/1538-4357/abc2d8",
+  "pivot_tev": 7.0,
+  "flux_unit": "TeV^-1 cm^-2 s^-1",
+  "sources": [
+    {
+      "name": "3HWC J0534+220",
+      "id": "3HWC:J0534+220",
+      "ra_deg": 83.6279,
+      "dec_deg": 22.0243,
+      "galactic_lon_deg": 184.54655248643084,
+      "galactic_lat_deg": -5.78316902993781,
+      "position_error_deg": 0.05725810686362343,
+      "search_radius_deg": 0.0,
+      "ts": 35736.499681,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 2.34204e-13,
+          "index": -2.57949,
+          "flux_stat_up": 1.40459e-15,
+          "flux_stat_down": -1.40228e-15,
+          "index_stat_up": 0.00465904,
+          "index_stat_down": -0.00465478,
+          "flux_sys_up": 5.524898950351944e-14,
+          "flux_sys_down": -3.402997237965378e-14,
+          "index_sys_up": 0.06690214196869962,
+          "index_sys_down": -0.018368070121817157
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0540+228",
+      "id": "3HWC:J0540+228",
+      "ra_deg": 85.166,
+      "dec_deg": 22.8719,
+      "galactic_lon_deg": 184.58335953841944,
+      "galactic_lat_deg": -4.128534019025944,
+      "position_error_deg": 0.1117493194053931,
+      "search_radius_deg": 0.0,
+      "ts": 28.83797401,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.7558e-15,
+          "index": -2.8396,
+          "flux_stat_up": 7.22962e-16,
+          "flux_stat_down": -7.59367e-16,
+          "index_stat_up": 0.1431,
+          "index_stat_down": -0.142449,
+          "flux_sys_up": 1.1274867328709466e-15,
+          "flux_sys_down": -8.119131807650368e-16,
+          "index_sys_up": 0.14373974711262028,
+          "index_sys_down": -0.033824130439672674
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0543+231",
+      "id": "3HWC:J0543+231",
+      "ra_deg": 85.7812,
+      "dec_deg": 23.115,
+      "galactic_lon_deg": 184.67383703425813,
+      "galactic_lat_deg": -3.51888872684935,
+      "position_error_deg": 0.10371238951246735,
+      "search_radius_deg": 0.0,
+      "ts": 34.22881829159999,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.2138e-15,
+          "index": -2.13144,
+          "flux_stat_up": 8.71736e-16,
+          "flux_stat_down": -9.33293e-16,
+          "index_stat_up": 0.148996,
+          "index_stat_down": -0.162878,
+          "flux_sys_up": 1.8639602695068373e-15,
+          "flux_sys_down": -5.978910986124481e-16,
+          "index_sys_up": 0.15678008578898003,
+          "index_sys_down": -0.014443029460608407
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0617+224",
+      "id": "3HWC:J0617+224",
+      "ra_deg": 94.3945,
+      "dec_deg": 22.4676,
+      "galactic_lon_deg": 189.18378884411936,
+      "galactic_lat_deg": 3.0491674265685167,
+      "position_error_deg": 0.14179577157414483,
+      "search_radius_deg": 0.0,
+      "ts": 32.32616107209999,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.50239e-15,
+          "index": -3.04754,
+          "flux_stat_up": 7.89759e-16,
+          "flux_stat_down": -7.8931e-16,
+          "index_stat_up": 0.111311,
+          "index_stat_down": -0.109698,
+          "flux_sys_up": 1.2303814744708244e-15,
+          "flux_sys_down": -7.742744326277344e-16,
+          "index_sys_up": 0.05715960636673388,
+          "index_sys_down": -0.02309992640680947
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0621+382",
+      "id": "3HWC:J0621+382",
+      "ra_deg": 95.3174,
+      "dec_deg": 38.2059,
+      "galactic_lon_deg": 175.4442539498823,
+      "galactic_lat_deg": 10.966142286770406,
+      "position_error_deg": 0.3006685543268377,
+      "search_radius_deg": 0.5,
+      "ts": 27.9577620001,
+      "fits": [
+        {
+          "radius_deg": 0.5,
+          "flux": 8.9463e-15,
+          "index": -2.41278,
+          "flux_stat_up": 1.44571e-15,
+          "flux_stat_down": -1.51397e-15,
+          "index_stat_up": 0.124872,
+          "index_stat_down": -0.129419,
+          "flux_sys_up": 2.5685575624852173e-15,
+          "flux_sys_down": -1.1970289967665775e-15,
+          "index_sys_up": 0.08123247318652783,
+          "index_sys_down": -0.01364870689845784
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0630+186",
+      "id": "3HWC:J0630+186",
+      "ra_deg": 97.6904,
+      "dec_deg": 18.6818,
+      "galactic_lon_deg": 193.979055562971,
+      "galactic_lat_deg": 4.019631841846343,
+      "position_error_deg": 0.10067860619376424,
+      "search_radius_deg": 0.0,
+      "ts": 38.8819590916,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 5.14521e-15,
+          "index": -2.2131,
+          "flux_stat_up": 8.35303e-16,
+          "flux_stat_down": -9.00608e-16,
+          "index_stat_up": 0.133398,
+          "index_stat_down": -0.143305,
+          "flux_sys_up": 2.145520543024699e-15,
+          "flux_sys_down": -8.487239841320613e-16,
+          "index_sys_up": 0.1427596809326783,
+          "index_sys_down": -0.022115114740827987
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0631+107",
+      "id": "3HWC:J0631+107",
+      "ra_deg": 97.7783,
+      "dec_deg": 10.731,
+      "galactic_lon_deg": 201.07907821840138,
+      "galactic_lat_deg": 0.42732642347516486,
+      "position_error_deg": 0.08944771216746701,
+      "search_radius_deg": 0.0,
+      "ts": 26.4723627169,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 3.99907e-15,
+          "index": -2.23357,
+          "flux_stat_up": 8.71908e-16,
+          "flux_stat_down": -9.63045e-16,
+          "index_stat_up": 0.169151,
+          "index_stat_down": -0.192158,
+          "flux_sys_up": 1.3993164479305608e-15,
+          "flux_sys_down": -6.417987233151834e-16,
+          "index_sys_up": 0.1010792278363861,
+          "index_sys_down": -0.007647260947554654
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0631+169",
+      "id": "3HWC:J0631+169",
+      "ra_deg": 97.9541,
+      "dec_deg": 16.9578,
+      "galactic_lon_deg": 195.62946566174335,
+      "galactic_lat_deg": 3.451365473553972,
+      "position_error_deg": 0.1722645141400539,
+      "search_radius_deg": 0.0,
+      "ts": 39.090630062500004,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 5.87718e-15,
+          "index": -2.50732,
+          "flux_stat_up": 6.97804e-16,
+          "flux_stat_down": -6.96159e-16,
+          "index_stat_up": 0.13069,
+          "index_stat_down": -0.136125,
+          "flux_sys_up": 1.9535381805902846e-15,
+          "flux_sys_down": -9.052946419392971e-16,
+          "index_sys_up": 0.13362854859647302,
+          "index_sys_down": -0.02700590120695849
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0633+191",
+      "id": "3HWC:J0633+191",
+      "ra_deg": 98.4375,
+      "dec_deg": 19.1155,
+      "galactic_lon_deg": 193.91599771000259,
+      "galactic_lat_deg": 4.846518989078212,
+      "position_error_deg": 0.2819246030540692,
+      "search_radius_deg": 0.0,
+      "ts": 27.512647562500003,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.81684e-15,
+          "index": -2.63937,
+          "flux_stat_up": 6.66805e-16,
+          "flux_stat_down": -6.61631e-16,
+          "index_stat_up": 0.144903,
+          "index_stat_down": -0.149044,
+          "flux_sys_up": 1.2944428711441838e-15,
+          "flux_sys_down": -7.009894615156498e-16,
+          "index_sys_up": 0.0954024873889564,
+          "index_sys_down": -0.019758307113718204
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0634+067",
+      "id": "3HWC:J0634+067",
+      "ra_deg": 98.6572,
+      "dec_deg": 6.72981,
+      "galactic_lon_deg": 205.02943787433315,
+      "galactic_lat_deg": -0.6492596234276837,
+      "position_error_deg": 0.2191839948225168,
+      "search_radius_deg": 0.5,
+      "ts": 36.2147593369,
+      "fits": [
+        {
+          "radius_deg": 0.5,
+          "flux": 8.98151e-15,
+          "index": -2.265,
+          "flux_stat_up": 1.33991e-15,
+          "flux_stat_down": -1.38586e-15,
+          "index_stat_up": 0.0951234,
+          "index_stat_down": -0.101621,
+          "flux_sys_up": 2.7296877999143064e-15,
+          "flux_sys_down": -1.231697573351916e-15,
+          "index_sys_up": 0.08550442386216031,
+          "index_sys_down": -0.009371888817095704
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0634+165",
+      "id": "3HWC:J0634+165",
+      "ra_deg": 98.5254,
+      "dec_deg": 16.5293,
+      "galactic_lon_deg": 196.26225792781753,
+      "galactic_lat_deg": 3.741289785562531,
+      "position_error_deg": 0.10904315512097477,
+      "search_radius_deg": 0.0,
+      "ts": 29.963143299600002,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 5.007e-15,
+          "index": -2.51958,
+          "flux_stat_up": 6.94874e-16,
+          "flux_stat_down": -7.67906e-16,
+          "index_stat_up": 0.194556,
+          "index_stat_down": -0.223853,
+          "flux_sys_up": 1.6445167382851406e-15,
+          "flux_sys_down": -8.093663554287394e-16,
+          "index_sys_up": 0.1278526855408209,
+          "index_sys_down": -0.0276144636015258
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0634+180",
+      "id": "3HWC:J0634+180",
+      "ra_deg": 98.7451,
+      "dec_deg": 18.053,
+      "galactic_lon_deg": 194.99853022250207,
+      "galactic_lat_deg": 4.622867895676509,
+      "position_error_deg": 0.09291951333101421,
+      "search_radius_deg": 0.0,
+      "ts": 60.0336734596,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 7.29972e-15,
+          "index": -2.47255,
+          "flux_stat_up": 7.10606e-16,
+          "flux_stat_down": -7.10434e-16,
+          "index_stat_up": 0.10209,
+          "index_stat_down": -0.105496,
+          "flux_sys_up": 2.2165527452068456e-15,
+          "flux_sys_down": -1.0677444171635824e-15,
+          "index_sys_up": 0.11440262322167277,
+          "index_sys_down": -0.015206281596761363
+        }
+      ]
+    },
+    {
+      "name": "3HWC J0659+147",
+      "id": "3HWC:J0659+147",
+      "ra_deg": 104.854,
+      "dec_deg": 14.7474,
+      "galactic_lon_deg": 200.6046777537886,
+      "galactic_lat_deg": 8.396874179679566,
+      "position_error_deg": 0.12180069728677574,
+      "search_radius_deg": 0.0,
+      "ts": 28.836255603599998,
+      "fits": []
+    },
+    {
+      "name": "3HWC J0702+147",
+      "id": "3HWC:J0702+147",
+      "ra_deg": 105.557,
+      "dec_deg": 14.7474,
+      "galactic_lon_deg": 200.90503638695603,
+      "galactic_lat_deg": 9.008458135230764,
+      "position_error_deg": 0.19415810466368053,
+      "search_radius_deg": 0.0,
+      "ts": 28.947950908899998,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 3.5983e-15,
+          "index": -1.99337,
+          "flux_stat_up": 1.08336e-15,
+          "flux_stat_down": -1.26305e-15,
+          "index_stat_up": 0.192236,
+          "index_stat_down": -0.244103,
+          "flux_sys_up": 1.923080390155336e-15,
+          "flux_sys_down": -5.090392576216496e-16,
+          "index_sys_up": 0.18305236873638092,
+          "index_sys_down": -0.017382916901371972
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1104+381",
+      "id": "3HWC:J1104+381",
+      "ra_deg": 166.113,
+      "dec_deg": 38.1585,
+      "galactic_lon_deg": 179.94535262389425,
+      "galactic_lat_deg": 65.04672823773043,
+      "position_error_deg": 0.057285122044096796,
+      "search_radius_deg": 0.0,
+      "ts": 3025.28600676,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 6.94382e-14,
+          "index": -3.03623,
+          "flux_stat_up": 1.33933e-15,
+          "flux_stat_down": -1.33052e-15,
+          "index_stat_up": 0.0117891,
+          "index_stat_down": -0.0118083,
+          "flux_sys_up": 1.655937414585467e-14,
+          "flux_sys_down": -1.1417705568212902e-14,
+          "index_sys_up": 0.060214226724254506,
+          "index_sys_down": -0.02446517116228735
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1654+397",
+      "id": "3HWC:J1654+397",
+      "ra_deg": 253.521,
+      "dec_deg": 39.7413,
+      "galactic_lon_deg": 63.580758539696895,
+      "galactic_lat_deg": 38.816517824165665,
+      "position_error_deg": 0.08552101007156451,
+      "search_radius_deg": 0.0,
+      "ts": 227.78959329000003,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 2.00005e-14,
+          "index": -2.90711,
+          "flux_stat_up": 1.04346e-15,
+          "flux_stat_down": -1.03931e-15,
+          "index_stat_up": 0.0397035,
+          "index_stat_down": -0.0397157,
+          "flux_sys_up": 5.260758975898817e-15,
+          "flux_sys_down": -3.2381461799152928e-15,
+          "index_sys_up": 0.06424778206288533,
+          "index_sys_down": -0.023990500203205305
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1739+099",
+      "id": "3HWC:J1739+099",
+      "ra_deg": 264.99,
+      "dec_deg": 9.93472,
+      "galactic_lon_deg": 33.8929338579342,
+      "galactic_lat_deg": 20.344658199902295,
+      "position_error_deg": 0.06389566126716556,
+      "search_radius_deg": 0.0,
+      "ts": 28.210545049599997,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 3.27683e-15,
+          "index": -1.98266,
+          "flux_stat_up": 8.11231e-16,
+          "flux_stat_down": -7.8521e-16,
+          "index_stat_up": 0.132323,
+          "index_stat_down": -0.141275,
+          "flux_sys_up": 1.421128506219265e-15,
+          "flux_sys_down": -5.590265876405166e-16,
+          "index_sys_up": 0.12118924828548085,
+          "index_sys_down": -0.022670796192458882
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1743+149",
+      "id": "3HWC:J1743+149",
+      "ra_deg": 265.825,
+      "dec_deg": 14.9403,
+      "galactic_lon_deg": 39.13370185966307,
+      "galactic_lat_deg": 21.682571413299353,
+      "position_error_deg": 0.10003791209140449,
+      "search_radius_deg": 0.0,
+      "ts": 25.897717440400005,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.03814e-15,
+          "index": -2.3704,
+          "flux_stat_up": 7.19547e-16,
+          "flux_stat_down": -7.51117e-16,
+          "index_stat_up": 0.148981,
+          "index_stat_down": -0.159415,
+          "flux_sys_up": 1.3028754032508254e-15,
+          "flux_sys_down": -6.16294463625952e-16,
+          "index_sys_up": 0.07749076654673133,
+          "index_sys_down": -0.016554703259194926
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1757-240",
+      "id": "3HWC:J1757-240",
+      "ra_deg": 269.297,
+      "dec_deg": -24.092,
+      "galactic_lon_deg": 5.485670335334923,
+      "galactic_lat_deg": 0.25169776035413155,
+      "position_error_deg": 0.47976472068964265,
+      "search_radius_deg": 1.0,
+      "ts": 28.6193970841,
+      "fits": [
+        {
+          "radius_deg": 1.0,
+          "flux": 7.2015e-14,
+          "index": -2.80227,
+          "flux_stat_up": 1.09432e-14,
+          "flux_stat_down": -1.12686e-14,
+          "index_stat_up": 0.106043,
+          "index_stat_down": -0.108764,
+          "flux_sys_up": 1.7580059549387206e-14,
+          "flux_sys_down": -9.163494956074347e-15,
+          "index_sys_up": 0.06660888679448092,
+          "index_sys_down": -0.033384035106619456
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1803-211",
+      "id": "3HWC:J1803-211",
+      "ra_deg": 270.967,
+      "dec_deg": -21.1818,
+      "galactic_lon_deg": 8.77704605857123,
+      "galactic_lat_deg": 0.35832673679393207,
+      "position_error_deg": 0.2725539674766247,
+      "search_radius_deg": 0.0,
+      "ts": 38.415451920399995,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 2.79263e-14,
+          "index": -2.58935,
+          "flux_stat_up": 5.41273e-15,
+          "flux_stat_down": -5.66352e-15,
+          "index_stat_up": 0.13271,
+          "index_stat_down": -0.137288,
+          "flux_sys_up": 1.032490942850832e-14,
+          "flux_sys_down": -4.410240752714075e-15,
+          "index_sys_up": 0.08554497647436715,
+          "index_sys_down": -0.03668065021233956
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1809-190",
+      "id": "3HWC:J1809-190",
+      "ra_deg": 272.461,
+      "dec_deg": -19.0366,
+      "galactic_lon_deg": 11.33393817750925,
+      "galactic_lat_deg": 0.17889446010177934,
+      "position_error_deg": 0.08146166277578235,
+      "search_radius_deg": 0.0,
+      "ts": 264.82354755999995,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 6.80233e-14,
+          "index": -2.58931,
+          "flux_stat_up": 4.40177e-15,
+          "flux_stat_down": -4.45658e-15,
+          "index_stat_up": 0.0471956,
+          "index_stat_down": -0.0476004,
+          "flux_sys_up": 2.451105815441064e-14,
+          "flux_sys_down": -9.706132543855969e-15,
+          "index_sys_up": 0.09337142282304609,
+          "index_sys_down": -0.025986663887462885
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1813-125",
+      "id": "3HWC:J1813-125",
+      "ra_deg": 273.34,
+      "dec_deg": -12.521,
+      "galactic_lon_deg": 17.455980062208344,
+      "galactic_lat_deg": 2.569547306878516,
+      "position_error_deg": 0.14139771426911998,
+      "search_radius_deg": 0.0,
+      "ts": 51.884793672099995,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 1.98524e-14,
+          "index": -2.808,
+          "flux_stat_up": 1.984e-15,
+          "flux_stat_down": -1.97436e-15,
+          "index_stat_up": 0.100179,
+          "index_stat_down": -0.0995795,
+          "flux_sys_up": 5.853394033174259e-15,
+          "flux_sys_down": -3.075874730479118e-15,
+          "index_sys_up": 0.0927352888602825,
+          "index_sys_down": -0.029794677377007896
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1813-174",
+      "id": "3HWC:J1813-174",
+      "ra_deg": 273.428,
+      "dec_deg": -17.4654,
+      "galactic_lon_deg": 13.153160416368372,
+      "galactic_lat_deg": 0.1296433616891893,
+      "position_error_deg": 0.06376531043243577,
+      "search_radius_deg": 0.0,
+      "ts": 415.996816,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 7.40318e-14,
+          "index": -2.54238,
+          "flux_stat_up": 3.9699e-15,
+          "flux_stat_down": -4.01262e-15,
+          "index_stat_up": 0.0395909,
+          "index_stat_down": -0.039891,
+          "flux_sys_up": 2.670650196922839e-14,
+          "flux_sys_down": -1.0736515771534083e-14,
+          "index_sys_up": 0.08834667792282835,
+          "index_sys_down": -0.022970912041101254
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1819-150",
+      "id": "3HWC:J1819-150",
+      "ra_deg": 274.79,
+      "dec_deg": -15.0948,
+      "galactic_lon_deg": 15.86023092193062,
+      "galactic_lat_deg": 0.10740389309406256,
+      "position_error_deg": 0.14186413297585432,
+      "search_radius_deg": 0.0,
+      "ts": 93.8094913809,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 3.39129e-14,
+          "index": -2.89561,
+          "flux_stat_up": 2.54073e-15,
+          "flux_stat_down": -2.51939e-15,
+          "index_stat_up": 0.0753496,
+          "index_stat_down": -0.0745325,
+          "flux_sys_up": 1.0321546057354973e-14,
+          "flux_sys_down": -5.422553078956444e-15,
+          "index_sys_up": 0.1005643092752098,
+          "index_sys_down": -0.0326699097029667
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1825-134",
+      "id": "3HWC:J1825-134",
+      "ra_deg": 276.46,
+      "dec_deg": -13.4014,
+      "galactic_lon_deg": 18.11538855267712,
+      "galactic_lat_deg": -0.5264015036122983,
+      "position_error_deg": 0.05743602897162013,
+      "search_radius_deg": 0.0,
+      "ts": 2212.479369,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 1.254e-13,
+          "index": -2.35473,
+          "flux_stat_up": 3.39361e-15,
+          "flux_stat_down": -3.41121e-15,
+          "index_stat_up": 0.0193223,
+          "index_stat_down": -0.0194172,
+          "flux_sys_up": 5.3123748041718605e-14,
+          "flux_sys_down": -1.8277488312128664e-14,
+          "index_sys_up": 0.11097995629842339,
+          "index_sys_down": -0.015231621712739623
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1831-095",
+      "id": "3HWC:J1831-095",
+      "ra_deg": 277.866,
+      "dec_deg": -9.59407,
+      "galactic_lon_deg": 22.126976599872663,
+      "galactic_lat_deg": 0.022106274469584682,
+      "position_error_deg": 0.1416896446961859,
+      "search_radius_deg": 0.0,
+      "ts": 237.69313928999998,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 3.3815e-14,
+          "index": -2.60749,
+          "flux_stat_up": 1.84267e-15,
+          "flux_stat_down": -1.87182e-15,
+          "index_stat_up": 0.0572916,
+          "index_stat_down": -0.0574461,
+          "flux_sys_up": 1.2190682767589354e-14,
+          "flux_sys_down": -5.253296436524404e-15,
+          "index_sys_up": 0.1243791919896574,
+          "index_sys_down": -0.026083736312115805
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1837-066",
+      "id": "3HWC:J1837-066",
+      "ra_deg": 279.404,
+      "dec_deg": -6.61714,
+      "galactic_lon_deg": 25.47056243522451,
+      "galactic_lat_deg": 0.04239008017571728,
+      "position_error_deg": 0.0574854835556638,
+      "search_radius_deg": 0.0,
+      "ts": 1542.7062952899998,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 8.19072e-14,
+          "index": -2.72943,
+          "flux_stat_up": 1.72882e-15,
+          "flux_stat_down": -1.72434e-15,
+          "index_stat_up": 0.0219511,
+          "index_stat_down": -0.0218924,
+          "flux_sys_up": 2.5211833674653655e-14,
+          "flux_sys_down": -1.3232796405839542e-14,
+          "index_sys_up": 0.10866534636212255,
+          "index_sys_down": -0.031144058823473788
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1843-034",
+      "id": "3HWC:J1843-034",
+      "ra_deg": 280.986,
+      "dec_deg": -3.4712,
+      "galactic_lon_deg": 28.988815917718807,
+      "galactic_lat_deg": 0.0821744771217642,
+      "position_error_deg": 0.05792782201553183,
+      "search_radius_deg": 0.0,
+      "ts": 876.56260624,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.72494e-14,
+          "index": -2.35659,
+          "flux_stat_up": 1.56695e-15,
+          "flux_stat_down": -1.58572e-15,
+          "index_stat_up": 0.0311909,
+          "index_stat_down": -0.031196,
+          "flux_sys_up": 1.962643501590648e-14,
+          "flux_sys_down": -7.246738194774257e-15,
+          "index_sys_up": 0.1430049604034766,
+          "index_sys_down": -0.01828350622829281
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1844-001",
+      "id": "3HWC:J1844-001",
+      "ra_deg": 281.074,
+      "dec_deg": -0.18651,
+      "galactic_lon_deg": 31.951535395510483,
+      "galactic_lat_deg": 1.503915724843245,
+      "position_error_deg": 0.15212509111086284,
+      "search_radius_deg": 0.0,
+      "ts": 33.178406404899995,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 7.4341e-15,
+          "index": -2.76466,
+          "flux_stat_up": 9.62453e-16,
+          "flux_stat_down": -9.5998e-16,
+          "index_stat_up": 0.122399,
+          "index_stat_down": -0.124353,
+          "flux_sys_up": 2.3753945510588344e-15,
+          "flux_sys_down": -1.260868728060142e-15,
+          "index_sys_up": 0.1237148952228467,
+          "index_sys_down": -0.025832318904813946
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1847-017",
+      "id": "3HWC:J1847-017",
+      "ra_deg": 281.953,
+      "dec_deg": -1.75346,
+      "galactic_lon_deg": 30.9580914865657,
+      "galactic_lat_deg": 0.006918527635089001,
+      "position_error_deg": 0.08662755723896945,
+      "search_radius_deg": 0.0,
+      "ts": 338.12957689,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 2.77392e-14,
+          "index": -2.86872,
+          "flux_stat_up": 1.31406e-15,
+          "flux_stat_down": -1.33231e-15,
+          "index_stat_up": 0.0443712,
+          "index_stat_down": -0.0443531,
+          "flux_sys_up": 8.407503360475092e-15,
+          "flux_sys_down": -5.134439757792468e-15,
+          "index_sys_up": 0.1040902257659188,
+          "index_sys_down": -0.03919586585342919
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1849+001",
+      "id": "3HWC:J1849+001",
+      "ra_deg": 282.349,
+      "dec_deg": 0.149208,
+      "galactic_lon_deg": 32.83194845097951,
+      "galactic_lat_deg": 0.5223552763604106,
+      "position_error_deg": 0.058926550434770936,
+      "search_radius_deg": 0.0,
+      "ts": 427.53005824,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 2.3544e-14,
+          "index": -2.17163,
+          "flux_stat_up": 1.40465e-15,
+          "flux_stat_down": -1.42481e-15,
+          "index_stat_up": 0.0433589,
+          "index_stat_down": -0.0438878,
+          "flux_sys_up": 1.1600516313940514e-14,
+          "flux_sys_down": -3.89334737982626e-15,
+          "index_sys_up": 0.1643964844514625,
+          "index_sys_down": -0.014866875932757222
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1852+013",
+      "id": "3HWC:J1852+013",
+      "ra_deg": 283.052,
+      "dec_deg": 1.34299,
+      "galactic_lon_deg": 34.21496880868591,
+      "galactic_lat_deg": 0.44103499623067083,
+      "position_error_deg": 0.08948224341106666,
+      "search_radius_deg": 0.0,
+      "ts": 126.66827208999999,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 1.45411e-14,
+          "index": -2.78695,
+          "flux_stat_up": 1.03708e-15,
+          "flux_stat_down": -1.05523e-15,
+          "index_stat_up": 0.077652,
+          "index_stat_down": -0.078276,
+          "flux_sys_up": 4.37554036001269e-15,
+          "flux_sys_down": -2.6444673910071216e-15,
+          "index_sys_up": 0.1258856024333204,
+          "index_sys_down": -0.03889027513402286
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1857+027",
+      "id": "3HWC:J1857+027",
+      "ra_deg": 284.326,
+      "dec_deg": 2.79876,
+      "galactic_lon_deg": 36.091238677695856,
+      "galactic_lat_deg": -0.027806201113628713,
+      "position_error_deg": 0.05860113040282032,
+      "search_radius_deg": 0.0,
+      "ts": 763.5274240000001,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 3.59053e-14,
+          "index": -2.82619,
+          "flux_stat_up": 1.23992e-15,
+          "flux_stat_down": -1.24296e-15,
+          "index_stat_up": 0.0296623,
+          "index_stat_down": -0.0297514,
+          "flux_sys_up": 1.0210501624352251e-14,
+          "flux_sys_down": -6.4691452496369274e-15,
+          "index_sys_up": 0.09928240478554096,
+          "index_sys_down": -0.03496268010321853
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1857+051",
+      "id": "3HWC:J1857+051",
+      "ra_deg": 284.326,
+      "dec_deg": 5.19207,
+      "galactic_lon_deg": 38.220797236539056,
+      "galactic_lat_deg": 1.0646322701284838,
+      "position_error_deg": 0.10845523320613847,
+      "search_radius_deg": 0.0,
+      "ts": 35.316277562500005,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 5.89303e-15,
+          "index": -3.03382,
+          "flux_stat_up": 9.97251e-16,
+          "flux_stat_down": -1.02891e-15,
+          "index_stat_up": 0.124472,
+          "index_stat_down": -0.123016,
+          "flux_sys_up": 1.7579700629444742e-15,
+          "flux_sys_down": -1.1939495934540122e-15,
+          "index_sys_up": 0.09053031646912549,
+          "index_sys_down": -0.04006194952819951
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1907+085",
+      "id": "3HWC:J1907+085",
+      "ra_deg": 286.787,
+      "dec_deg": 8.57411,
+      "galactic_lon_deg": 42.346401007042765,
+      "galactic_lat_deg": 0.4414079384381208,
+      "position_error_deg": 0.08902620881011057,
+      "search_radius_deg": 0.0,
+      "ts": 75.45754075689999,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 8.35587e-15,
+          "index": -2.94932,
+          "flux_stat_up": 9.43263e-16,
+          "flux_stat_down": -9.70496e-16,
+          "index_stat_up": 0.0905403,
+          "index_stat_down": -0.090738,
+          "flux_sys_up": 2.4641288428304628e-15,
+          "flux_sys_down": -1.5806044978010797e-15,
+          "index_sys_up": 0.08522843128909467,
+          "index_sys_down": -0.0402095983566119
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1908+063",
+      "id": "3HWC:J1908+063",
+      "ra_deg": 287.051,
+      "dec_deg": 6.39188,
+      "galactic_lon_deg": 40.52949688877524,
+      "galactic_lat_deg": -0.7953831135183328,
+      "position_error_deg": 0.057893237302876294,
+      "search_radius_deg": 0.0,
+      "ts": 1320.87906721,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.4726e-14,
+          "index": -2.12311,
+          "flux_stat_up": 1.36428e-15,
+          "flux_stat_down": -1.38013e-15,
+          "index_stat_up": 0.0254432,
+          "index_stat_down": -0.0254258,
+          "flux_sys_up": 2.073591394416943e-14,
+          "flux_sys_down": -7.0580848592235025e-15,
+          "index_sys_up": 0.17602940265762423,
+          "index_sys_down": -0.0208142499264328
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1912+103",
+      "id": "3HWC:J1912+103",
+      "ra_deg": 288.062,
+      "dec_deg": 10.3516,
+      "galactic_lon_deg": 44.503681679361534,
+      "galactic_lat_deg": 0.14596168168264448,
+      "position_error_deg": 0.08517765461886542,
+      "search_radius_deg": 0.0,
+      "ts": 198.24921601,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 1.45222e-14,
+          "index": -2.84838,
+          "flux_stat_up": 9.33106e-16,
+          "flux_stat_down": -9.38372e-16,
+          "index_stat_up": 0.0512751,
+          "index_stat_down": -0.0514716,
+          "flux_sys_up": 4.3671953893087974e-15,
+          "flux_sys_down": -2.6425424477953043e-15,
+          "index_sys_up": 0.08572808816251497,
+          "index_sys_down": -0.03313958056463619
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1913+048",
+      "id": "3HWC:J1913+048",
+      "ra_deg": 288.325,
+      "dec_deg": 4.85506,
+      "galactic_lon_deg": 39.750428447541815,
+      "galactic_lat_deg": -2.6291914639453644,
+      "position_error_deg": 0.1318318961520588,
+      "search_radius_deg": 0.0,
+      "ts": 44.67919806249999,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 6.83878e-15,
+          "index": -2.37239,
+          "flux_stat_up": 9.35494e-16,
+          "flux_stat_down": -9.91148e-16,
+          "index_stat_up": 0.12721,
+          "index_stat_down": -0.131861,
+          "flux_sys_up": 2.8066146188573882e-15,
+          "flux_sys_down": -1.0972184996544673e-15,
+          "index_sys_up": 0.1425651058288805,
+          "index_sys_down": -0.031596866933289926
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1914+118",
+      "id": "3HWC:J1914+118",
+      "ra_deg": 288.677,
+      "dec_deg": 11.8722,
+      "galactic_lon_deg": 46.13071403719902,
+      "galactic_lat_deg": 0.3168058468799077,
+      "position_error_deg": 0.09082719771823568,
+      "search_radius_deg": 0.0,
+      "ts": 102.93117025000001,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 9.52354e-15,
+          "index": -2.87525,
+          "flux_stat_up": 9.48871e-16,
+          "flux_stat_down": -9.97053e-16,
+          "index_stat_up": 0.0955514,
+          "index_stat_down": -0.0983253,
+          "flux_sys_up": 2.9477068068273006e-15,
+          "flux_sys_down": -1.8682370040805857e-15,
+          "index_sys_up": 0.09731879880064298,
+          "index_sys_down": -0.05118664767300138
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1915+164",
+      "id": "3HWC:J1915+164",
+      "ra_deg": 288.765,
+      "dec_deg": 16.4126,
+      "galactic_lon_deg": 50.19272129603271,
+      "galactic_lat_deg": 2.3498521018568352,
+      "position_error_deg": 0.10395433328365784,
+      "search_radius_deg": 0.0,
+      "ts": 27.4721691321,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.64785e-15,
+          "index": -2.60106,
+          "flux_stat_up": 6.62093e-16,
+          "flux_stat_down": -6.53902e-16,
+          "index_stat_up": 0.132831,
+          "index_stat_down": -0.134736,
+          "flux_sys_up": 1.396719878402609e-15,
+          "flux_sys_down": -6.836255960136368e-16,
+          "index_sys_up": 0.0709628163195349,
+          "index_sys_down": -0.014852336516521458
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1918+159",
+      "id": "3HWC:J1918+159",
+      "ra_deg": 289.688,
+      "dec_deg": 15.9077,
+      "galactic_lon_deg": 50.158718577176735,
+      "galactic_lat_deg": 1.3301968998485607,
+      "position_error_deg": 0.11423285327402243,
+      "search_radius_deg": 0.0,
+      "ts": 31.5556321536,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 5.05052e-15,
+          "index": -2.49227,
+          "flux_stat_up": 6.94949e-16,
+          "flux_stat_down": -7.23213e-16,
+          "index_stat_up": 0.152796,
+          "index_stat_down": -0.168665,
+          "flux_sys_up": 1.7585465848546632e-15,
+          "flux_sys_down": -8.046566337289466e-16,
+          "index_sys_up": 0.13326897613473276,
+          "index_sys_down": -0.02420862449624078
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1920+147",
+      "id": "3HWC:J1920+147",
+      "ra_deg": 290.171,
+      "dec_deg": 14.7859,
+      "galactic_lon_deg": 49.386036873612994,
+      "galactic_lat_deg": 0.3929209865143418,
+      "position_error_deg": 0.10174172472981383,
+      "search_radius_deg": 0.0,
+      "ts": 55.4019705625,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 5.9869e-15,
+          "index": -2.97544,
+          "flux_stat_up": 9.30667e-16,
+          "flux_stat_down": -9.79615e-16,
+          "index_stat_up": 0.125215,
+          "index_stat_down": -0.126236,
+          "flux_sys_up": 2.0005112750244618e-15,
+          "flux_sys_down": -1.3389793066362159e-15,
+          "index_sys_up": 0.11127872213500692,
+          "index_sys_down": -0.04579404983182837
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1922+140",
+      "id": "3HWC:J1922+140",
+      "ra_deg": 290.698,
+      "dec_deg": 14.0926,
+      "galactic_lon_deg": 49.014674901987476,
+      "galactic_lat_deg": -0.3837475287545433,
+      "position_error_deg": 0.06217476721218437,
+      "search_radius_deg": 0.0,
+      "ts": 176.58423225,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 1.29663e-14,
+          "index": -2.62464,
+          "flux_stat_up": 7.69855e-16,
+          "flux_stat_down": -7.6593e-16,
+          "index_stat_up": 0.061202,
+          "index_stat_down": -0.0617501,
+          "flux_sys_up": 3.7366937975836335e-15,
+          "flux_sys_down": -2.0437832754233012e-15,
+          "index_sys_up": 0.08972870945243822,
+          "index_sys_down": -0.023105482033491127
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1923+169",
+      "id": "3HWC:J1923+169",
+      "ra_deg": 290.786,
+      "dec_deg": 16.9578,
+      "galactic_lon_deg": 51.58074547802973,
+      "galactic_lat_deg": 0.8938453420867261,
+      "position_error_deg": 0.10384083264696438,
+      "search_radius_deg": 0.0,
+      "ts": 46.1284114041,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 5.16891e-15,
+          "index": -3.06638,
+          "flux_stat_up": 8.23596e-16,
+          "flux_stat_down": -8.38254e-16,
+          "index_stat_up": 0.104929,
+          "index_stat_down": -0.101391,
+          "flux_sys_up": 1.42564988099498e-15,
+          "flux_sys_down": -9.19531123171478e-16,
+          "index_sys_up": 0.07325324907469942,
+          "index_sys_down": -0.025834531155026097
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1928+178",
+      "id": "3HWC:J1928+178",
+      "ra_deg": 292.104,
+      "dec_deg": 17.8177,
+      "galactic_lon_deg": 52.9348626827506,
+      "galactic_lat_deg": 0.1953246088657993,
+      "position_error_deg": 0.0841863281991327,
+      "search_radius_deg": 0.0,
+      "ts": 216.70195264000003,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 1.36465e-14,
+          "index": -2.30466,
+          "flux_stat_up": 8.63169e-16,
+          "flux_stat_down": -9.00386e-16,
+          "index_stat_up": 0.0703717,
+          "index_stat_down": -0.0715551,
+          "flux_sys_up": 5.34102366054486e-15,
+          "flux_sys_down": -2.1411660217040618e-15,
+          "index_sys_up": 0.16953167196721664,
+          "index_sys_down": -0.02269682356630576
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1930+188",
+      "id": "3HWC:J1930+188",
+      "ra_deg": 292.544,
+      "dec_deg": 18.8394,
+      "galactic_lon_deg": 54.03181866269674,
+      "galactic_lat_deg": 0.3179297228507438,
+      "position_error_deg": 0.08739810379632207,
+      "search_radius_deg": 0.0,
+      "ts": 115.61840675999998,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 1.01857e-14,
+          "index": -2.76059,
+          "flux_stat_up": 7.80664e-16,
+          "flux_stat_down": -7.82636e-16,
+          "index_stat_up": 0.0652029,
+          "index_stat_down": -0.066216,
+          "flux_sys_up": 2.9476951869045085e-15,
+          "flux_sys_down": -1.701105761879608e-15,
+          "index_sys_up": 0.08531788675301301,
+          "index_sys_down": -0.027235487878868616
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1935+213",
+      "id": "3HWC:J1935+213",
+      "ra_deg": 293.95,
+      "dec_deg": 21.3819,
+      "galactic_lon_deg": 56.89572472298774,
+      "galactic_lat_deg": 0.3912969268360396,
+      "position_error_deg": 0.12441025280973232,
+      "search_radius_deg": 0.0,
+      "ts": 26.214707200899998,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.44106e-15,
+          "index": -2.73471,
+          "flux_stat_up": 6.70906e-16,
+          "flux_stat_down": -6.88821e-16,
+          "index_stat_up": 0.159898,
+          "index_stat_down": -0.156797,
+          "flux_sys_up": 1.2957453051182558e-15,
+          "flux_sys_down": -6.910287859677045e-16,
+          "index_sys_up": 0.07520420799396772,
+          "index_sys_down": -0.026185610552362744
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1936+223",
+      "id": "3HWC:J1936+223",
+      "ra_deg": 294.082,
+      "dec_deg": 22.3063,
+      "galactic_lon_deg": 57.76267485813427,
+      "galactic_lat_deg": 0.7348066115485584,
+      "position_error_deg": 0.10775372999834885,
+      "search_radius_deg": 0.0,
+      "ts": 28.2241437696,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.11868e-15,
+          "index": -2.91277,
+          "flux_stat_up": 9.09942e-16,
+          "flux_stat_down": -1.21437e-15,
+          "index_stat_up": 0.269779,
+          "index_stat_down": -0.30006,
+          "flux_sys_up": 1.4520820507202747e-15,
+          "flux_sys_down": -1.1547909550321222e-15,
+          "index_sys_up": 0.19745069941633542,
+          "index_sys_down": -0.10564338739362733
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1937+193",
+      "id": "3HWC:J1937+193",
+      "ra_deg": 294.39,
+      "dec_deg": 19.313,
+      "galactic_lon_deg": 55.29146050312156,
+      "galactic_lat_deg": -0.9787543872734171,
+      "position_error_deg": 0.1266006360939512,
+      "search_radius_deg": 0.0,
+      "ts": 25.228620296099997,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.18783e-15,
+          "index": -2.89869,
+          "flux_stat_up": 7.33524e-16,
+          "flux_stat_down": -7.80514e-16,
+          "index_stat_up": 0.155725,
+          "index_stat_down": -0.15881,
+          "flux_sys_up": 1.2307953625964797e-15,
+          "flux_sys_down": -7.976667732762852e-16,
+          "index_sys_up": 0.08763824564652091,
+          "index_sys_down": -0.035519253933606686
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1940+237",
+      "id": "3HWC:J1940+237",
+      "ra_deg": 295.049,
+      "dec_deg": 23.7655,
+      "galactic_lon_deg": 59.47087193160663,
+      "galactic_lat_deg": 0.6747502788786671,
+      "position_error_deg": 0.3581703832503557,
+      "search_radius_deg": 0.0,
+      "ts": 27.227941441600002,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.00789e-15,
+          "index": -3.14054,
+          "flux_stat_up": 7.99117e-16,
+          "flux_stat_down": -7.96778e-16,
+          "index_stat_up": 0.118363,
+          "index_stat_down": -0.114078,
+          "flux_sys_up": 1.134252432010177e-15,
+          "flux_sys_down": -7.55887768601265e-16,
+          "index_sys_up": 0.06756799020246201,
+          "index_sys_down": -0.03476597618361942
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1950+242",
+      "id": "3HWC:J1950+242",
+      "ra_deg": 297.686,
+      "dec_deg": 24.2556,
+      "galactic_lon_deg": 61.102249389228916,
+      "galactic_lat_deg": -1.1640752078120828,
+      "position_error_deg": 0.10919867595264064,
+      "search_radius_deg": 0.0,
+      "ts": 25.100801404899997,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 4.26146e-15,
+          "index": -2.4904,
+          "flux_stat_up": 6.77604e-16,
+          "flux_stat_down": -7.24199e-16,
+          "index_stat_up": 0.179036,
+          "index_stat_down": -0.193258,
+          "flux_sys_up": 1.5060769320044717e-15,
+          "flux_sys_down": -6.785321407391098e-16,
+          "index_sys_up": 0.14927877980476628,
+          "index_sys_down": -0.018352743664095686
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1951+266",
+      "id": "3HWC:J1951+266",
+      "ra_deg": 297.905,
+      "dec_deg": 26.6101,
+      "galactic_lon_deg": 63.22817150116562,
+      "galactic_lat_deg": -0.13260413433413729,
+      "position_error_deg": 0.6100974995861171,
+      "search_radius_deg": 0.5,
+      "ts": 35.6018668929,
+      "fits": [
+        {
+          "radius_deg": 0.5,
+          "flux": 8.45752e-15,
+          "index": -2.36102,
+          "flux_stat_up": 1.17807e-15,
+          "flux_stat_down": -1.26617e-15,
+          "index_stat_up": 0.124637,
+          "index_stat_down": -0.129284,
+          "flux_sys_up": 2.580223869338474e-15,
+          "flux_sys_down": -1.2957719495744608e-15,
+          "index_sys_up": 0.1106912769824252,
+          "index_sys_down": -0.015677997321086636
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1951+293",
+      "id": "3HWC:J1951+293",
+      "ra_deg": 297.993,
+      "dec_deg": 29.3988,
+      "galactic_lon_deg": 65.66456632148567,
+      "galactic_lat_deg": 1.2266905821325733,
+      "position_error_deg": 0.13774125354996847,
+      "search_radius_deg": 0.0,
+      "ts": 68.74847476090001,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 7.85466e-15,
+          "index": -2.46867,
+          "flux_stat_up": 7.72758e-16,
+          "flux_stat_down": -7.81147e-16,
+          "index_stat_up": 0.0932646,
+          "index_stat_down": -0.0961381,
+          "flux_sys_up": 2.726923588158642e-15,
+          "flux_sys_down": -1.238331283807366e-15,
+          "index_sys_up": 0.10478249901581867,
+          "index_sys_down": -0.020351267773777625
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1954+286",
+      "id": "3HWC:J1954+286",
+      "ra_deg": 298.696,
+      "dec_deg": 28.631,
+      "galactic_lon_deg": 65.32195948919086,
+      "galactic_lat_deg": 0.3046874216205936,
+      "position_error_deg": 0.14230363407868024,
+      "search_radius_deg": 0.0,
+      "ts": 48.34977156,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 6.41974e-15,
+          "index": -2.4189,
+          "flux_stat_up": 7.66391e-16,
+          "flux_stat_down": -7.96147e-16,
+          "index_stat_up": 0.120165,
+          "index_stat_down": -0.124669,
+          "flux_sys_up": 2.439186983848512e-15,
+          "flux_sys_down": -9.919318481508696e-16,
+          "index_sys_up": 0.14934561024683685,
+          "index_sys_down": -0.01792304940572297
+        }
+      ]
+    },
+    {
+      "name": "3HWC J1957+291",
+      "id": "3HWC:J1957+291",
+      "ra_deg": 299.355,
+      "dec_deg": 29.1849,
+      "galactic_lon_deg": 66.09481522397733,
+      "galactic_lat_deg": 0.09901782162167358,
+      "position_error_deg": 0.09790138082471027,
+      "search_radius_deg": 0.0,
+      "ts": 41.0224878144,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 6.2472e-15,
+          "index": -2.53562,
+          "flux_stat_up": 7.36739e-16,
+          "flux_stat_down": -7.39339e-16,
+          "index_stat_up": 0.129279,
+          "index_stat_down": -0.135591,
+          "flux_sys_up": 2.0825351183833615e-15,
+          "flux_sys_down": -9.910830089351748e-16,
+          "index_sys_up": 0.11196606852077973,
+          "index_sys_down": -0.02175727694358896
+        }
+      ]
+    },
+    {
+      "name": "3HWC J2005+311",
+      "id": "3HWC:J2005+311",
+      "ra_deg": 301.465,
+      "dec_deg": 31.1699,
+      "galactic_lon_deg": 68.74421481094123,
+      "galactic_lat_deg": -0.39832435910498265,
+      "position_error_deg": 0.12066169033429422,
+      "search_radius_deg": 0.0,
+      "ts": 33.08665441000001,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 5.59681e-15,
+          "index": -2.57508,
+          "flux_stat_up": 7.3335e-16,
+          "flux_stat_down": -7.30673e-16,
+          "index_stat_up": 0.126571,
+          "index_stat_down": -0.129898,
+          "flux_sys_up": 1.7670449395702985e-15,
+          "flux_sys_down": -8.91907473150102e-16,
+          "index_sys_up": 0.10511231849788134,
+          "index_sys_down": -0.01770829466662408
+        }
+      ]
+    },
+    {
+      "name": "3HWC J2006+340",
+      "id": "3HWC:J2006+340",
+      "ra_deg": 301.729,
+      "dec_deg": 34.0036,
+      "galactic_lon_deg": 71.25236731397277,
+      "galactic_lat_deg": 0.93917696407282,
+      "position_error_deg": 0.13740978868026751,
+      "search_radius_deg": 0.0,
+      "ts": 67.43053879210001,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 8.47941e-15,
+          "index": -2.55548,
+          "flux_stat_up": 8.2542e-16,
+          "flux_stat_down": -8.52145e-16,
+          "index_stat_up": 0.12372,
+          "index_stat_down": -0.126662,
+          "flux_sys_up": 3.1000205900737184e-15,
+          "flux_sys_down": -1.4832415135712044e-15,
+          "index_sys_up": 0.15272450949340108,
+          "index_sys_down": -0.029654711261451056
+        }
+      ]
+    },
+    {
+      "name": "3HWC J2010+345",
+      "id": "3HWC:J2010+345",
+      "ra_deg": 302.695,
+      "dec_deg": 34.5453,
+      "galactic_lon_deg": 72.14074721389515,
+      "galactic_lat_deg": 0.5629440730923078,
+      "position_error_deg": 0.16505498551049516,
+      "search_radius_deg": 0.0,
+      "ts": 27.576361742399996,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 5.39509e-15,
+          "index": -2.91346,
+          "flux_stat_up": 8.51855e-16,
+          "flux_stat_down": -8.68263e-16,
+          "index_stat_up": 0.125708,
+          "index_stat_down": -0.12501,
+          "flux_sys_up": 1.5440134170663805e-15,
+          "flux_sys_down": -9.398862942297858e-16,
+          "index_sys_up": 0.09818474321400424,
+          "index_sys_down": -0.02812909703492119
+        }
+      ]
+    },
+    {
+      "name": "3HWC J2019+367",
+      "id": "3HWC:J2019+367",
+      "ra_deg": 304.937,
+      "dec_deg": 36.7953,
+      "galactic_lon_deg": 75.0235007842706,
+      "galactic_lat_deg": 0.30050410855262505,
+      "position_error_deg": 0.060771691239490215,
+      "search_radius_deg": 0.0,
+      "ts": 1227.45823201,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 3.47255e-14,
+          "index": -2.04431,
+          "flux_stat_up": 1.33199e-15,
+          "flux_stat_down": -1.3335e-15,
+          "index_stat_up": 0.0243816,
+          "index_stat_down": -0.0245201,
+          "flux_sys_up": 1.7776450524007874e-14,
+          "flux_sys_down": -5.698060548335727e-15,
+          "index_sys_up": 0.15502754884213324,
+          "index_sys_down": -0.017061480006142094
+        }
+      ]
+    },
+    {
+      "name": "3HWC J2020+403",
+      "id": "3HWC:J2020+403",
+      "ra_deg": 305.156,
+      "dec_deg": 40.3749,
+      "galactic_lon_deg": 78.07198896706655,
+      "galactic_lat_deg": 2.185908259900182,
+      "position_error_deg": 0.08837891300947304,
+      "search_radius_deg": 0.0,
+      "ts": 93.94164852249999,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 1.14202e-14,
+          "index": -3.11105,
+          "flux_stat_up": 1.19421e-15,
+          "flux_stat_down": -1.20646e-15,
+          "index_stat_up": 0.0748173,
+          "index_stat_down": -0.0746828,
+          "flux_sys_up": 3.367377124766395e-15,
+          "flux_sys_down": -2.1896922090787097e-15,
+          "index_sys_up": 0.08133180558674423,
+          "index_sys_down": -0.03622964255964993
+        }
+      ]
+    },
+    {
+      "name": "3HWC J2022+431",
+      "id": "3HWC:J2022+431",
+      "ra_deg": 305.522,
+      "dec_deg": 43.158,
+      "galactic_lon_deg": 80.52161686776422,
+      "galactic_lat_deg": 3.5404178358254796,
+      "position_error_deg": 0.09548525770138865,
+      "search_radius_deg": 0.0,
+      "ts": 28.9513944225,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 5.95278e-15,
+          "index": -2.33613,
+          "flux_stat_up": 1.10381e-15,
+          "flux_stat_down": -1.10641e-15,
+          "index_stat_up": 0.115477,
+          "index_stat_down": -0.120899,
+          "flux_sys_up": 2.197317769914948e-15,
+          "flux_sys_down": -8.618791885084588e-16,
+          "index_sys_up": 0.09665495693444826,
+          "index_sys_down": -0.01668836121373176
+        }
+      ]
+    },
+    {
+      "name": "3HWC J2023+324",
+      "id": "3HWC:J2023+324",
+      "ra_deg": 305.815,
+      "dec_deg": 32.4429,
+      "galactic_lon_deg": 71.85383970744738,
+      "galactic_lat_deg": -2.7695393221447073,
+      "position_error_deg": 0.7316724149761062,
+      "search_radius_deg": 1.0,
+      "ts": 30.700021377599995,
+      "fits": [
+        {
+          "radius_deg": 1.0,
+          "flux": 1.37889e-14,
+          "index": -2.6957,
+          "flux_stat_up": 1.89294e-15,
+          "flux_stat_down": -1.99846e-15,
+          "index_stat_up": 0.127163,
+          "index_stat_down": -0.122088,
+          "flux_sys_up": 3.1507998940110448e-15,
+          "flux_sys_down": -2.135001110561772e-15,
+          "index_sys_up": 0.060326580377143744,
+          "index_sys_down": -0.026424259686886227
+        }
+      ]
+    },
+    {
+      "name": "3HWC J2031+415",
+      "id": "3HWC:J2031+415",
+      "ra_deg": 307.925,
+      "dec_deg": 41.5107,
+      "galactic_lon_deg": 80.20977503863281,
+      "galactic_lat_deg": 1.138121516886047,
+      "position_error_deg": 0.058001280538630746,
+      "search_radius_deg": 0.0,
+      "ts": 556.85144529,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 3.0712e-14,
+          "index": -2.36229,
+          "flux_stat_up": 1.3453e-15,
+          "flux_stat_down": -1.36347e-15,
+          "index_stat_up": 0.0382498,
+          "index_stat_down": -0.038503,
+          "flux_sys_up": 1.3114706785894984e-14,
+          "flux_sys_down": -4.8646235342521645e-15,
+          "index_sys_up": 0.13614011164972678,
+          "index_sys_down": -0.01878640465868831
+        }
+      ]
+    },
+    {
+      "name": "3HWC J2043+443",
+      "id": "3HWC:J2043+443",
+      "ra_deg": 310.888,
+      "dec_deg": 44.3007,
+      "galactic_lon_deg": 83.7444197246352,
+      "galactic_lat_deg": 1.0978559054454118,
+      "position_error_deg": 0.24110961619549764,
+      "search_radius_deg": 0.5,
+      "ts": 28.5980022441,
+      "fits": [
+        {
+          "radius_deg": 0.5,
+          "flux": 9.67314e-15,
+          "index": -2.33434,
+          "flux_stat_up": 2.05703e-15,
+          "flux_stat_down": -2.18971e-15,
+          "index_stat_up": 0.139762,
+          "index_stat_down": -0.149655,
+          "flux_sys_up": 3.918199722818633e-15,
+          "flux_sys_down": -1.4864170514011195e-15,
+          "index_sys_up": 0.11163772167148497,
+          "index_sys_down": -0.015255038511914629
+        }
+      ]
+    },
+    {
+      "name": "3HWC J2227+610",
+      "id": "3HWC:J2227+610",
+      "ra_deg": 336.962,
+      "dec_deg": 61.0482,
+      "galactic_lon_deg": 106.42174578621707,
+      "galactic_lat_deg": 2.86628030851553,
+      "position_error_deg": 0.194069828418056,
+      "search_radius_deg": 0.0,
+      "ts": 52.5026320569,
+      "fits": [
+        {
+          "radius_deg": 0.0,
+          "flux": 3.08059e-14,
+          "index": -2.42778,
+          "flux_stat_up": 5.87416e-15,
+          "flux_stat_down": -5.81739e-15,
+          "index_stat_up": 0.0971515,
+          "index_stat_down": -0.102271,
+          "flux_sys_up": 1.3102543159558756e-14,
+          "flux_sys_down": -4.1126982648986096e-15,
+          "index_sys_up": 0.10307948874533707,
+          "index_sys_down": -0.021669616978617516
+        }
+      ]
+    }
+  ]
+}

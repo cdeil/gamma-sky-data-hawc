@@ -1,0 +1,17 @@
+creator_did = ivo://gamma-sky.local/P/hawc-3hwc-point-search
+obs_title = HAWC 3HWC point search
+obs_copyright = HAWC Collaboration, 3HWC catalog (Albert et al. 2020, ApJ 905, 76), doi:10.3847/1538-4357/abc2d8
+dataproduct_type = image
+hips_version = 1.4
+hips_status = public master unclonable
+hips_tile_format = fits
+hips_order = 1
+hips_order_min = 0
+hips_frame = equatorial
+hips_tile_width = 512
+hips_pixel_bitpix = -32
+hips_data_range = -5.5625e0 1.9e2
+hips_bunit = 1
+hips_pixel_cut = -5 15
+obs_regime = Gamma-ray
+hips_processing = Nearest native source cell after ICRS-to-FK5 J2000 transformation; no pooling; float32 values with the mantissa rounded to 6 bits (relative error <= 0.78 %), FITS GZIP_2 tile compression (lossless)
